@@ -1,0 +1,50 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Response to Your Feedback - The Arena Hive{% endblock %}
+
+{% block preheader %}We've responded to your feedback{% endblock %}
+
+{% block content %}
+    <h1>Response to Your Feedback</h1>
+
+    <p>
+        Hi {{ username }},
+    </p>
+
+    <p>
+        Thank you for taking the time to share your feedback with us. We've reviewed your submission and have a response for you.
+    </p>
+
+    <div style="background-color: #f8fafc; border-left: 4px solid #0ea5e9; padding: 20px; margin: 24px 0; border-radius: 4px;">
+        <p style="color: #64748b; font-size: 14px; margin: 0 0 8px 0; font-weight: 600;">
+            Your Feedback:
+        </p>
+        <p style="color: #0f172a; font-size: 15px; margin: 0; font-style: italic;">
+            "{{ feedback_subject }}"
+        </p>
+    </div>
+
+    <h2>Our Response</h2>
+
+    <div style="background-color: #f0f9ff; border-left: 4px solid #0284c7; padding: 20px; margin: 24px 0; border-radius: 4px;">
+        <p style="color: #0f172a; font-size: 15px; margin: 0; white-space: pre-wrap;">{{ admin_response }}</p>
+    </div>
+
+    <p style="margin-top: 32px;">
+        We truly appreciate your input and are committed to continuously improving The Arena Hive based on feedback from users like you.
+    </p>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 32px auto;">
+        <tr>
+            <td>
+                <a href="{{ frontend_url }}/feedback" class="email-button" style="display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff !important; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px;">
+                    Submit More Feedback
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <p style="color: #64748b; font-size: 14px; margin-top: 24px;">
+        Have more questions or feedback? Feel free to <a href="{{ frontend_url }}/feedback" style="color: #0ea5e9; text-decoration: underline;">submit another message</a> or <a href="{{ frontend_url }}/contact" style="color: #0ea5e9; text-decoration: underline;">contact our support team</a>.
+    </p>
+{% endblock %}

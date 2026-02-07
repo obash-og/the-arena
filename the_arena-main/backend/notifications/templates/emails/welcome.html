@@ -1,0 +1,57 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Welcome to The Arena Hive{% endblock %}
+
+{% block preheader %}Welcome to The Arena Hive - the ultimate platform for football fans!{% endblock %}
+
+{% block content %}
+    <h1>Welcome to The Arena Hive 🎉</h1>
+
+    <p>
+        We're thrilled to have you join our community of passionate football fans!
+        The Arena Hive is your ultimate platform for predictions, community engagement, and football excitement.
+    </p>
+
+    <h2>Get Started</h2>
+
+    <p>Here's how to make the most of your experience:</p>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: 16px 0;">
+        <tr>
+            <td style="padding: 12px 0;">
+                <strong style="color: #0ea5e9;">1. Join Communities</strong><br>
+                <span style="color: #64748b; font-size: 14px;">Connect with fans of your favorite teams and engage in discussions.</span>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 12px 0;">
+                <strong style="color: #0ea5e9;">2. Make Predictions</strong><br>
+                <span style="color: #64748b; font-size: 14px;">Submit your predictions for the current game week and compete with others.</span>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 12px 0;">
+                <strong style="color: #0ea5e9;">3. Engage with Fans</strong><br>
+                <span style="color: #64748b; font-size: 14px;">Share your thoughts, celebrate victories, and connect with fellow supporters.</span>
+            </td>
+        </tr>
+    </table>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 24px auto;">
+        <tr>
+            <td>
+                <a href="{{ frontend_url }}/dashboard" class="email-button" style="display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff !important; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px;">
+                    Go to Dashboard
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <p style="margin-top: 32px;">
+        Good luck and have fun!
+    </p>
+
+    <p style="color: #64748b; font-size: 14px; margin-top: 24px;">
+        Need help getting started? Check out our <a href="{{ frontend_url }}/help" style="color: #0ea5e9; text-decoration: underline;">Help Center</a> or <a href="{{ frontend_url }}/contact" style="color: #0ea5e9; text-decoration: underline;">contact our support team</a>.
+    </p>
+{% endblock %}

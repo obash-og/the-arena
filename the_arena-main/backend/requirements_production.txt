@@ -1,0 +1,28 @@
+# Production requirements for The Arena Hive platform
+# Includes all base requirements plus production-specific packages
+
+# Include base requirements
+-r requirements.txt
+
+# Production web server
+gunicorn==21.2.0
+
+# Redis support
+django-redis==5.4.0
+redis==5.0.1
+
+# Environment variable management
+python-decouple==3.8
+
+# Database connection pooling
+psycopg2-binary==2.9.9
+
+# Security and monitoring
+django-cors-headers==4.3.1
+whitenoise==6.6.0
+
+# Email Service
+django-anymail[brevo]==14.0
+
+# Performance
+django-debug-toolbar==4.2.0  # Only for staging, disable in production

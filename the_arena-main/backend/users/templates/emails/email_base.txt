@@ -1,0 +1,20 @@
+{% block preheader %}{% endblock %}
+
+================================================================================
+The Arena Hive
+================================================================================
+
+{% block content %}{% endblock %}
+
+================================================================================
+
+© {% now "Y" %} The Arena Hive. All rights reserved.
+
+About: {{ frontend_url }}/about
+Help: {{ frontend_url }}/help
+Contact: {{ frontend_url }}/contact
+
+You're receiving this email because you have an account with The Arena Hive.
+Manage email preferences: {{ frontend_url }}/settings/notifications
+
+================================================================================

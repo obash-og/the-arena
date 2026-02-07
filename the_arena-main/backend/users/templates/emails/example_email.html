@@ -1,0 +1,43 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Example Email - The Arena Hive{% endblock %}
+
+{% block preheader %}This is an example email using the base template{% endblock %}
+
+{% block content %}
+<h1>Welcome to The Arena Hive!</h1>
+
+<p>
+    This is an example email that demonstrates how to use the base email template.
+    The template includes consistent branding, responsive design, and follows the platform's theme.
+</p>
+
+<p>
+    <a href="{{ frontend_url }}/dashboard" class="email-button" style="display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff !important; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px; margin: 16px 0;">
+        Go to Dashboard
+    </a>
+</p>
+
+<h2>Key Features</h2>
+
+<p>
+    The base template includes:
+</p>
+
+<ul style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 16px 0; padding-left: 20px;">
+    <li>Responsive design that works on all devices</li>
+    <li>Platform theme colors and typography</li>
+    <li>Consistent header with logo</li>
+    <li>Footer with social links and unsubscribe options</li>
+    <li>Dark mode support</li>
+</ul>
+
+<p>
+    If you have any questions, feel free to reach out to our support team.
+</p>
+
+<p style="color: #64748b; font-size: 14px; margin-top: 24px;">
+    Best regards,<br>
+    The ARENA Team
+</p>
+{% endblock %}

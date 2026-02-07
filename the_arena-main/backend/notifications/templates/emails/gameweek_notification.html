@@ -1,0 +1,45 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Game Week {{ gameweek_number }} is Live! - The Arena Hive{% endblock %}
+
+{% block preheader %}Game Week {{ gameweek_number }} is now available. Make your predictions!{% endblock %}
+
+{% block content %}
+    <h1>Game Week {{ gameweek_number }} is Live! ⚽</h1>
+
+    <p>
+        Hi {{ username }},
+    </p>
+
+    <p>
+        Great news! Game Week {{ gameweek_number }} has been published and is ready for your predictions.
+        Don't miss your chance to compete with other fans and climb the leaderboard!
+    </p>
+
+    <div style="background-color: #fef3c7; border-left: 4px solid #f59e0b; padding: 20px; margin: 24px 0; border-radius: 4px;">
+        <p style="color: #92400e; font-size: 14px; margin: 0 0 8px 0; font-weight: 600;">
+            ⏰ Prediction Deadline:
+        </p>
+        <p style="color: #92400e; font-size: 16px; margin: 0; font-weight: 700;">
+            {{ prediction_deadline }}
+        </p>
+    </div>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 32px auto;">
+        <tr>
+            <td>
+                <a href="{{ frontend_url }}/predictions/{{ gameweek_id }}" class="email-button" style="display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff !important; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px;">
+                    Make Your Predictions
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <p style="margin-top: 32px;">
+        Good luck with your predictions! 🍀
+    </p>
+
+    <p style="color: #64748b; font-size: 14px; margin-top: 24px;">
+        Want to compete with friends? Create or join a <a href="{{ frontend_url }}/mini-leagues" style="color: #0ea5e9; text-decoration: underline;">mini league</a> to see who's the best predictor!
+    </p>
+{% endblock %}

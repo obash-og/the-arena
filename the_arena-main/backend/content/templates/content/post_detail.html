@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ og_title }}</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="{{ og_title }}" />
+    <meta property="og:description" content="{{ og_description }}" />
+    <meta property="og:image" content="{{ og_image }}" />
+    <meta property="og:url" content="{{ og_url }}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Arena Hive" />
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ og_title }}" />
+    <meta name="twitter:description" content="{{ og_description }}" />
+    <meta name="twitter:image" content="{{ og_image }}" />
+    
+    <!-- Redirect to frontend -->
+    <meta http-equiv="refresh" content="0;url={{ frontend_url }}" />
+    <script>
+        window.location.href = "{{ frontend_url }}";
+    </script>
+</head>
+<body>
+    <p>Redirecting to <a href="{{ frontend_url }}">The Arena Hive</a>...</p>
+</body>
+</html>

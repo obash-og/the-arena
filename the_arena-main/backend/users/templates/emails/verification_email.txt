@@ -1,0 +1,51 @@
+{% block preheader %}Verify your email address to activate your account{% endblock %}
+
+================================================================================
+The Arena Hive
+================================================================================
+
+WELCOME TO THE ARENA HIVE!
+
+Hi {{ user.username }},
+
+Thank you for registering with The Arena Hive! We're excited to have you join 
+our community of sports fans and prediction enthusiasts.
+
+To get started, please verify your email address by clicking the link below:
+
+{{ verification_url }}
+
+⏰ This verification link will expire in {{ expiration_hours }} hours.
+
+WHAT'S NEXT?
+
+Once you verify your email, you'll be able to:
+
+• Make predictions on upcoming matches
+• Join mini-leagues and compete with friends
+• Share your fan moments in the FanCam
+• Connect with other sports enthusiasts
+• Climb the leaderboards and earn achievements
+
+================================================================================
+
+DIDN'T CREATE AN ACCOUNT?
+
+If you didn't register for The Arena Hive, you can safely ignore this email. 
+Your email address will not be used without verification.
+
+Best regards,
+The Arena Hive Team
+
+================================================================================
+
+© {% now "Y" %} The Arena Hive. All rights reserved.
+
+About: {{ frontend_url }}/about
+Help: {{ frontend_url }}/help
+Contact: {{ frontend_url }}/contact
+
+You're receiving this email because you registered for an account with The Arena Hive.
+Manage email preferences: {{ frontend_url }}/settings/notifications
+
+================================================================================

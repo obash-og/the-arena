@@ -1,0 +1,42 @@
+We've responded to your feedback
+
+================================================================================
+The Arena Hive
+================================================================================
+
+Response to Your Feedback
+
+Hi {{ username }},
+
+Thank you for taking the time to share your feedback with us. We've reviewed 
+your submission and have a response for you.
+
+Your Feedback:
+--------------
+"{{ feedback_subject }}"
+
+Our Response:
+-------------
+{{ admin_response }}
+
+We truly appreciate your input and are committed to continuously improving 
+The Arena Hive based on feedback from users like you.
+
+Submit More Feedback: {{ frontend_url }}/feedback
+
+Have more questions or feedback? Feel free to submit another message 
+({{ frontend_url }}/feedback) or contact our support team 
+({{ frontend_url }}/contact).
+
+================================================================================
+
+© {% now "Y" %} The Arena Hive. All rights reserved.
+
+About: {{ frontend_url }}/about
+Help: {{ frontend_url }}/help
+Contact: {{ frontend_url }}/contact
+
+You're receiving this email because you have an account with The Arena Hive.
+Manage email preferences: {{ frontend_url }}/settings/notifications
+
+================================================================================

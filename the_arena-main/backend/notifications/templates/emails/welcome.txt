@@ -1,0 +1,45 @@
+Welcome to The Arena Hive - the ultimate platform for football fans!
+
+================================================================================
+The Arena Hive
+================================================================================
+
+Welcome to The Arena Hive 🎉
+
+We're thrilled to have you join our community of passionate football fans!
+The Arena Hive is your ultimate platform for predictions, community engagement,
+and football excitement.
+
+Get Started
+-----------
+
+Here's how to make the most of your experience:
+
+1. Join Communities
+   Connect with fans of your favorite teams and engage in discussions.
+
+2. Make Predictions
+   Submit your predictions for the current game week and compete with others.
+
+3. Engage with Fans
+   Share your thoughts, celebrate victories, and connect with fellow supporters.
+
+Go to Dashboard: {{ frontend_url }}/dashboard
+
+Good luck and have fun!
+
+Need help getting started? Check out our Help Center ({{ frontend_url }}/help)
+or contact our support team ({{ frontend_url }}/contact).
+
+================================================================================
+
+© {% now "Y" %} The Arena Hive. All rights reserved.
+
+About: {{ frontend_url }}/about
+Help: {{ frontend_url }}/help
+Contact: {{ frontend_url }}/contact
+
+You're receiving this email because you have an account with The Arena Hive.
+Manage email preferences: {{ frontend_url }}/settings/notifications
+
+================================================================================

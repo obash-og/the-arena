@@ -1,0 +1,208 @@
+/* Gaming Menu Base Styles */
+.gaming-menu {
+  position: relative;
+}
+
+/* Desktop Styles */
+.gaming-menu.desktop .gaming-menu-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary, #374151);
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.gaming-menu.desktop .gaming-menu-trigger:hover {
+  background-color: var(--primary-50, #eff6ff);
+  color: var(--primary-700, #1d4ed8);
+}
+
+.gaming-menu.desktop .gaming-menu-trigger.active {
+  background-color: var(--primary-100, #dbeafe);
+  color: var(--primary-700, #1d4ed8);
+  font-weight: 600;
+}
+
+.gaming-menu.desktop .gaming-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+  animation: slideDown 0.2s ease-out;
+  z-index: 1000;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gaming-dropdown ul {
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+}
+
+.gaming-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary, #374151);
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.gaming-menu-item:hover {
+  background-color: var(--gray-100, #f3f4f6);
+  color: var(--text-primary, #374151);
+}
+
+.gaming-menu-item.active {
+  background-color: var(--primary-100, #dbeafe);
+  color: var(--primary-700, #1d4ed8);
+  font-weight: 600;
+}
+
+.gaming-menu-item.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.gaming-menu-item .badge {
+  margin-left: auto;
+  font-size: 0.75rem;
+  padding: 0.125rem 0.5rem;
+  background-color: var(--gray-200, #e5e7eb);
+  border-radius: 0.25rem;
+}
+
+/* Mobile Styles */
+.gaming-menu.mobile {
+  width: 100%;
+}
+
+.gaming-menu.mobile .gaming-menu-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem;
+  color: var(--text-primary, #374151);
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.gaming-menu.mobile .gaming-menu-trigger.active {
+  background-color: var(--primary-50, #eff6ff);
+  color: var(--primary-700, #1d4ed8);
+  font-weight: 600;
+}
+
+.gaming-menu.mobile .gaming-menu-trigger .arrow {
+  transition: transform 0.2s;
+}
+
+.gaming-menu.mobile .gaming-menu-trigger .arrow.open {
+  transform: rotate(180deg);
+}
+
+.gaming-menu.mobile .gaming-dropdown {
+  background-color: var(--gray-50, #f9fafb);
+  animation: expandDown 0.2s ease-out;
+}
+
+@keyframes expandDown {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 300px;
+    opacity: 1;
+  }
+}
+
+.gaming-menu.mobile .gaming-menu-item {
+  padding-left: 2rem;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .gaming-menu.desktop .gaming-menu-trigger {
+    color: #f3f4f6;
+  }
+
+  .gaming-menu.desktop .gaming-menu-trigger:hover {
+    background-color: #1e3a8a;
+    color: #bfdbfe;
+  }
+
+  .gaming-menu.desktop .gaming-menu-trigger.active {
+    background-color: #1e40af;
+    color: #dbeafe;
+    font-weight: 600;
+  }
+
+  .gaming-dropdown {
+    background: #1f2937;
+  }
+  
+  .gaming-menu-item {
+    color: #f3f4f6;
+  }
+
+  .gaming-menu-item:hover {
+    background-color: #374151;
+    color: #f3f4f6;
+  }
+
+  .gaming-menu-item.active {
+    background-color: #1e40af;
+    color: #dbeafe;
+    font-weight: 600;
+  }
+
+  .gaming-menu.mobile .gaming-menu-trigger {
+    color: #f3f4f6;
+  }
+
+  .gaming-menu.mobile .gaming-menu-trigger.active {
+    background-color: #1e3a8a;
+    color: #bfdbfe;
+    font-weight: 600;
+  }
+
+  .gaming-menu.mobile .gaming-dropdown {
+    background-color: #111827;
+  }
+}
+
+/* Accessibility */
+.gaming-menu-trigger:focus,
+.gaming-menu-item:focus {
+  outline: 2px solid var(--primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .gaming-dropdown,
+  .gaming-menu-trigger .arrow {
+    animation: none;
+    transition: none;
+  }
+}

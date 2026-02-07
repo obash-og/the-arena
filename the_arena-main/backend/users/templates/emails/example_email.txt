@@ -1,0 +1,27 @@
+{% extends "emails/email_base.txt" %}
+
+{% block preheader %}This is an example email using the base template{% endblock %}
+
+{% block content %}
+WELCOME TO The Arena Hive!
+
+This is an example email that demonstrates how to use the base email template.
+The template includes consistent branding, responsive design, and follows the 
+platform's theme.
+
+Go to Dashboard: {{ frontend_url }}/dashboard
+
+KEY FEATURES
+
+The base template includes:
+- Responsive design that works on all devices
+- Platform theme colors and typography
+- Consistent header with logo
+- Footer with social links and unsubscribe options
+- Dark mode support
+
+If you have any questions, feel free to reach out to our support team.
+
+Best regards,
+The ARENA Team
+{% endblock %}

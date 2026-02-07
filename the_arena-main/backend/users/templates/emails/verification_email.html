@@ -1,0 +1,63 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Verify Your Email - The Arena Hive{% endblock %}
+
+{% block preheader %}Verify your email address to activate your account{% endblock %}
+
+{% block content %}
+<h1>Welcome to The Arena Hive!</h1>
+
+<p>
+    Hello,
+</p>
+
+<p>
+    Thank you for registering with The Arena Hive! We're excited to have you join our community of sports fans and prediction enthusiasts.
+</p>
+
+<p>
+    To get started, please verify your email address by clicking the button below:
+</p>
+
+<p style="text-align: center;">
+    <a href="{{ verification_url }}" class="email-button" style="display: inline-block; padding: 14px 32px; background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff !important; text-decoration: none; border-radius: 8px; font-weight: 600; font-size: 16px; margin: 16px 0;">
+        Verify Email Address
+    </a>
+</p>
+
+<p style="color: #64748b; font-size: 14px;">
+    Or copy and paste this link into your browser:
+</p>
+
+<p style="word-break: break-all; color: #0ea5e9 !important; font-size: 14px; background-color: #f8fafc; padding: 12px; border-radius: 6px; border: 1px solid #e2e8f0;">
+    {{ verification_url }}
+</p>
+
+<p style="color: #ef4444; font-size: 14px; margin-top: 24px;">
+    ⏰ This verification link will expire in {{ expiration_hours }} hours.
+</p>
+
+<h2>What's Next?</h2>
+
+<p>
+    Once you verify your email, you'll be able to:
+</p>
+
+<ul style="color: #cbd5e1 !important; font-size: 16px; line-height: 1.6; margin: 0 0 16px 0; padding-left: 20px;">
+    <li>Make predictions on upcoming matches</li>
+    <li>Join mini-leagues and compete with friends</li>
+    <li>Share your fan moments in the FanCam</li>
+    <li>Connect with other sports enthusiasts</li>
+    <li>Climb the leaderboards and earn achievements</li>
+</ul>
+
+<p style="color: #64748b; font-size: 14px; margin-top: 32px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
+    <strong>Didn't create an account?</strong><br>
+    If you didn't register for The Arena Hive, you can safely ignore this email. Your email address will not be used without verification.
+</p>
+
+<p style="color: #64748b; font-size: 14px; margin-top: 24px;">
+    Best regards,<br>
+    <strong>The Arena Hive Team</strong>
+</p>
+{% endblock %}

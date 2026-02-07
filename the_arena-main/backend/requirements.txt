@@ -1,0 +1,47 @@
+# Django Core
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# Redis and Celery
+redis==5.0.1
+celery==5.3.4
+
+# HTTP Requests
+requests==2.31.0
+
+# Image Processing
+Pillow==10.1.0
+
+# Environment Variables
+python-decouple==3.8
+
+# CORS Headers
+django-cors-headers==4.3.1
+
+# Authentication
+djangorestframework-simplejwt==5.3.0
+
+# Email Service
+django-anymail[brevo]==14.0
+
+# Rich Text Editor
+django-ckeditor==6.7.3
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+factory-boy==3.3.0
+faker==20.1.0
+hypothesis==6.92.1
+
+# Code Quality
+flake8==6.1.0
+black==23.11.0
+
+# Analytics
+posthog==3.7.4
+
+ipython

@@ -1,0 +1,35 @@
+Game Week {{ gameweek_number }} is now available. Make your predictions!
+
+================================================================================
+The Arena Hive
+================================================================================
+
+Game Week {{ gameweek_number }} is Live! ⚽
+
+Hi {{ username }},
+
+Great news! Game Week {{ gameweek_number }} has been published and is ready 
+for your predictions. Don't miss your chance to compete with other fans and 
+climb the leaderboard!
+
+⏰ Prediction Deadline: {{ prediction_deadline }}
+
+Make Your Predictions: {{ frontend_url }}/predictions/{{ gameweek_id }}
+
+Good luck with your predictions! 🍀
+
+Want to compete with friends? Create or join a mini league 
+({{ frontend_url }}/mini-leagues) to see who's the best predictor!
+
+================================================================================
+
+© {% now "Y" %} The Arena Hive. All rights reserved.
+
+About: {{ frontend_url }}/about
+Help: {{ frontend_url }}/help
+Contact: {{ frontend_url }}/contact
+
+You're receiving this email because you have an account with The Arena Hive.
+Manage email preferences: {{ frontend_url }}/settings/notifications
+
+================================================================================
